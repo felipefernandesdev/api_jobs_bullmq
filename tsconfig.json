@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                      // Versão do JavaScript que será gerada (moderna e rápida)
+    "module": "CommonJS",                    // Sistema de módulos (Padrão para Node.js)
+    "moduleResolution": "node",              // Como o TS vai resolver os imports
+    "ignoreDeprecations": "6.0",             // Silencia avisos de descontinuação no TypeScript 6.x
+    "outDir": "./dist",                      // Pasta onde o código compilado (.js) será salvo
+    "rootDir": "./src",                      // Pasta onde está o seu código fonte (.ts)
+    
+    "strict": true,                          // ATENÇÃO: Ativa o modo rigoroso (evita bugs e tipos `any` escondidos)
+    "esModuleInterop": true,                 // Permite usar `import fs from 'fs'` em vez de `import * as fs`
+    "skipLibCheck": true,                    // Ignora erros em arquivos de declaração (.d.ts) de bibliotecas (melhora a performance)
+    "forceConsistentCasingInFileNames": true,// Evita bugs de diferenças entre Windows (case-insensitive) e Linux (case-sensitive)
+    "resolveJsonModule": true,               // Permite importar arquivos `.json` diretamente no código
+    
+    "sourceMap": true,                       // Cria mapas para facilitar o debug no VS Code / Node
+    "declaration": true,                     // Gera arquivos `.d.ts` (útil se você estiver criando uma biblioteca/npm package)
+    "removeComments": false                  // Mantém os comentários no código final (mude para true se quiser minificar)
+  },
+  "include": ["src/**/*"],                   // Quais arquivos o TypeScript deve compilar
+  "exclude": ["node_modules", "dist"]        // O que o TypeScript deve ignorar
+}
